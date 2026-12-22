@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+
+# uv が作る隔離venv(スキル配布物ではない)
+.venv/
